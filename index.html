@@ -1,725 +1,176 @@
-<!DOCTYPE html>
-<html lang="th">
-
+<!doctype html>
+<html lang="en">
 <head>
-  <!-- Required meta tags-->
-  <meta charset="utf-8">
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JKD85631CP"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-JKD85631CP');
-  </script>
-  <!-- Title-->
-  <title>Jetanat Sukhawadee Portfolio</title>
-  <!-- Description-->
-  <meta name="description" content="Portfolio">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <!-- Favicons-->
-  <link rel="apple-touch-icon" sizes="180x180" href="img/favicons/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="img/favicons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="img/favicons/favicon-16x16.png">
-  <!-- Web fonts-->
-  <link href="https://fonts.googleapis.com/css?family=Poppins:300,300i,400,400i,500,500i,600,600i,700,700i,800,800i&amp;display=swap" rel="stylesheet">
-  <!-- CSS vendors-->
-  <link rel="stylesheet" href="css/bootstrap-custom.css">
-  <link rel="stylesheet" href="css/ionicons.min.css">
-  <link rel="stylesheet" href="css/tiny-slider.css">
-  <link rel="stylesheet" href="css/lity.min.css">
-  <link rel="stylesheet" href="css/simplebar.min.css">
-  <link rel="stylesheet" href="css/jquery.mb.YTPlayer.min.css">
-  <!-- Main CSS-->
-  <link rel="stylesheet" href="css/main.css">
-  <!-- CSS Color scheme-->
-  <link id="color-scheme" rel="stylesheet" href="css/colors/main-darkgreen.css">
-  <!-- Custom CSS (Add your custom CSS styles to this file)-->
-  <link rel="stylesheet" href="css/custom.css">
-  <!-- removeIf(customizerDist)-->
-  <!--<link rel="stylesheet" href="../customizer/main.css">-->
-  <!-- endremoveIf(customizerDist)-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jetanat Sukhawadee — Senior UX/UI Designer, Design Systems</title>
+<meta name="description" content="Senior UX/UI Designer specializing in enterprise design systems: token architecture, Figma-to-code handoff and AI-assisted design workflows.">
+<link rel="icon" href="img/favicons/favicon-32x32.png.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#14181F;background:#FFFFFF}
+a{color:#2457D6}a:hover{color:#1A3FA0}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;font-weight:600;margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 32px}
+.top{border-bottom:1px solid #E3E6EC;position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);z-index:10}
+.top .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px}
+.brand{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#14181F;text-decoration:none}
+.nav{display:flex;gap:24px;font-size:14px}
+.nav a{color:#4A5262;text-decoration:none}.nav a:hover{color:#14181F}
+.eyebrow{margin:0 0 16px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#2457D6}
+.hero{padding-top:96px;padding-bottom:80px}
+.hero h1{font-size:60px;line-height:1.05;max-width:860px}
+.lead{margin:24px 0 0;max-width:640px;font-size:19px;line-height:1.6;color:#4A5262}
+.btns{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none}
+.btn-primary{background:#2457D6;color:#FFFFFF}.btn-primary:hover{background:#1A3FA0;color:#FFFFFF}
+.btn-ghost{border:1px solid #C4CAD4;color:#14181F}.btn-ghost:hover{border-color:#14181F;color:#14181F}
+section{padding:80px 0;border-top:1px solid #E3E6EC}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:36px}
+.sec-head h2{font-size:34px}
+.grid{display:grid;gap:16px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}@media (max-width:760px){.g2{grid-template-columns:1fr}}
+.pillar{padding:28px;background:#F4F6F9;border-radius:12px}
+.pillar h3{font-size:20px;margin-top:14px}
+.pillar p{margin:10px 0 0;font-size:15px;line-height:1.6;color:#4A5262}
+.num{font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;color:#2457D6}
+.card{display:flex;flex-direction:column;border:1px solid #E3E6EC;border-radius:14px;overflow:hidden;text-decoration:none;color:#14181F;transition:border-color .15s,transform .15s}
+a.card:hover{border-color:#2457D6;transform:translateY(-2px);color:#14181F}
+.card-art{height:180px;background:#F4F6F9;display:flex;align-items:center;justify-content:center;padding:24px;gap:10px;flex-wrap:wrap}
+.card-body{padding:24px;flex:1;display:flex;flex-direction:column}
+.tag{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:#5E6676}
+.card h3{font-size:22px;margin-top:8px;line-height:1.25}
+.card p{margin:10px 0 0;font-size:15px;line-height:1.6;color:#4A5262;flex:1}
+.more{margin-top:18px;font-size:14px;font-weight:600;color:#2457D6}
+.soon{color:#5E6676}
+.chip{white-space:nowrap;padding:8px 12px;border-radius:6px;font-size:13px;font-family:ui-monospace,Menlo,monospace;background:#FFFFFF;border:1px solid #D5DAE3}
+.chip.on{background:#2457D6;border-color:#2457D6;color:#FFFFFF}
+.arrow{color:#5E6676;font-size:16px}
+.job{display:flex;flex-wrap:wrap;gap:8px 32px;padding:24px 0;border-bottom:1px solid #E3E6EC}
+.job:last-child{border-bottom:0}
+.job-when{flex:0 0 190px;font-size:14px;color:#5E6676;padding-top:3px}
+.job-what{flex:1 1 420px;min-width:0}
+.job-what h3{font-size:19px}
+.job-what .co{margin-top:4px;font-size:15px;color:#4A5262}
+.job-what ul{margin:12px 0 0;padding-left:18px;font-size:15px;line-height:1.7;color:#2B313C}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.skill{padding:8px 14px;border-radius:999px;background:#F4F6F9;font-size:14px}
+.contact{background:#14181F;color:#FFFFFF;border-top:0}
+.contact h2{font-size:40px;max-width:640px}
+.contact p{color:#C4CAD4;font-size:17px;line-height:1.6;max-width:560px}
+.contact a.link{color:#FFFFFF;font-size:18px;font-weight:600;text-decoration:none;border-bottom:1px solid #5E6676}
+.contact a.link:hover{border-color:#FFFFFF}
+footer{background:#14181F;color:#8A93A3;font-size:13px;padding:24px 0;border-top:1px solid #2B313C}
+@media (max-width:600px){.hero{padding-top:56px;padding-bottom:56px}.hero h1{font-size:38px}.wrap{padding-left:20px;padding-right:20px}section{padding:56px 0}.sec-head h2{font-size:28px}.contact h2{font-size:30px}}
+</style>
 </head>
+<body>
 
-<body class="theme-dark">
-  <!-- Preloader-->
-  <div class="preloader">
-    <div class="preloader-block">
-      <div class="preloader-icon"><span class="loading-dot loading-dot-1"></span><span class="loading-dot loading-dot-2"></span><span class="loading-dot loading-dot-3"></span></div>
-    </div>
-  </div>
-  <div id="overlay-effect"></div>
-  <!-- Navbar-->
-  <nav class="navbar-expand-md navbar fixed-top" id="navbar"><a class="navbar-brand" data-scroll="" href="#home-area">
-      <!-- Navbar Logo-->
-      <img class="img-fluid" src="img/gap.png" alt="Logo"></a>
-    <span class="navbar-menu ml-auto" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" role="button"><span class="btn-line"></span></span>
-    <div class="collapse navbar-collapse order-1 order-lg-0" id="navbarSupportedContent">
-      <!-- Navbar menu-->
-      <ul class="navbar-nav ml-auto">
-        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-        <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
-        <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
-        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
-  <!-- Home-->
-  <section class="home-area element-cover-bg" id="home" style="background-image:url(img/home.jpg)">
-    <div class="container h-100">
-      <div class="row h-100 align-items-center justify-content-center">
-        <div class="col-12 col-lg-8 home-content text-center">
-          <h1 class="home-name">Jetanat <span>Sukhawadee</span></h1>
-          <h4 class="cd-headline clip home-headline">I'm a <span class="cd-words-wrapper single-headline"><b class="is-visible">UX/UI Designer</b><b>Web Designer</b><b>Graphic Designer</b></span></h4>
-        </div>
-      </div>
-    </div>
-    <div class="fixed-wrapper">
-      <!-- Languages list-->
-      <div class="fixed-block block-left">
-        <ul class="list-unstyled languages-list">
-          <!--<li><a href="#0"><span class="single-language">ENG</span></a></li>
-          <li><a href="#0"><span class="single-language">JAP</span></a></li>/-->
-        </ul>
-      </div>
-      <!-- Social media icons-->
-      <div class="fixed-block block-right">
-        <ul class="list-unstyled social-icons">
-          <!--<li><a href="#0"><i class="icon ion-logo-twitter"></i></a></li>
-          <li><a href="#0"><i class="icon ion-logo-facebook"></i></a></li>
-          <li><a href="#0"><i class="icon ion-logo-linkedin"></i></a></li>
-          <li><a href="#0"><i class="icon ion-logo-github"></i></a></li>
-          <li><a href="#0"><i class="icon ion-logo-instagram"></i></a></li>-->
-        </ul>
-      </div>
-    </div>
-  </section>
-  <!-- About lightbox-->
-  <div class="lightbox-wrapper" id="about" data-simplebar>
-    <div class="container">
-      <div class="lightbox-close">
-        <div class="close-btn" data-modal-close=""><span class="btn-line"></span></div>
-      </div>
-      <div class="row">
-        <div class="col-12">
-          <div class="lightbox-content">
-            <div class="row">
-              <div class="col-12">
-                <div class="section-heading page-heading">
-                  <p class="section-description">Get to know me</p>
-                  <h2 class="section-title">About Me</h2>
-                  <div class="animated-bar"></div>
-                </div>
-              </div>
-            </div>
-            <!-- Info section-->
-            <div class="info-section single-section">
-              <div class="row align-items-center">
-                <!-- Picture part-->
-                <div class="col-12 col-lg-5 info-img"><img class="img-fluid img-thumbnail" src="img/info-img.jpg" alt="About Picture"></div>
-                <!-- Content part-->
-                <div class="col-12 col-lg-7 info-content">
-                  <div class="content-block">
-                    <h2 class="content-subtitle">Hello,</h2>
-                    <h6 class="content-title">I'm a UX/UI Designer, Web Designer and Graphic Designer</h6>
-                    <div class="content-description">
-                      <p>Hello, I am Jetanat Sukhawadee UX/UI Designer, Web Designer and Graphic Designer, i have experience with UX/UI Websites designs User journey and System Flow</p>
-                    </div>
-                    <address class="content-info">
-                      <div class="row">
-                        <div class="col-12 col-md-6 single-info"><span>Name:</span>
-                          <p>Jetanat Sukhawadee</p>
-                        </div>
-                        <div class="col-12 col-md-6 single-info"><span>Email:</span>
-                          <p><a href="mailto:jetanat.g@gmail.com">jetanat.g@gmail.com</a></p>
-                        </div>
-                      </div>
-                      <div class="row">
-                        <div class="col-12 col-md-6 single-info"><span>From:</span>
-                          <p>Bang Phli, Samut Prakan</p>
-                        </div>
-                      </div>
-                    </address>
-                    <div class="d-block d-sm-flex align-items-center"><a class="btn content-download button-main button-scheme" href="cv/Jetanat_Sukhawadee_2025.pdf" role="button" target="_blank">Download CV</a>
-                      <!--<ul class="list-unstyled list-inline content-follow">
-                        <li class="list-inline-item"><a href="#0"><i class="icon ion-logo-twitter"></i></a></li>
-                        <li class="list-inline-item"><a href="#0"><i class="icon ion-logo-instagram"></i></a></li>
-                        <li class="list-inline-item"><a href="#0"><i class="icon ion-logo-linkedin"></i></a></li>
-                        <li class="list-inline-item"><a href="#0"><i class="icon ion-logo-github"></i></a></li>
-                        <li class="list-inline-item"><a href="#0"><i class="icon ion-logo-facebook"></i></a></li>
-                      </ul>-->
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- Services section-->
-            <div class="services-section single-section">
-              <div class="row">
-                <div class="col-12">
-                  <div class="section-heading">
-                    <!--<p class="section-description">text</p>-->
-                    <h2 class="section-title">My Skill</h2>
-                  </div>
-                </div>
-              </div>
-              <div class="row">
-                <!-- Single service-->
-                <div class="col-12 col-md-6 col-lg-4">
-                  <div class="single-service"><i class="icon service-icon ion-md-phone-portrait"></i>
-                    <h6 class="service-title">UX/UI Design</h6>
-                    <p class="service-description">Visual designing, Creativity and product envisioning, Problem-solving</p>
-                  </div>
-                </div>
-                <!-- Single service-->
-                <div class="col-12 col-md-6 col-lg-4">
-                  <div class="single-service"><i class="icon service-icon ion-md-brush"></i>
-                    <h6 class="service-title">Figma</h6>
-                    <p class="service-description">Prototype, Design System, UI Design, Variables, Component</p>
-                  </div>
-                </div>
-                <!-- Single service-->
-                <div class="col-12 col-md-6 col-lg-4">
-                  <div class="single-service"><i class="icon service-icon ion-md-desktop"></i>
-                    <h6 class="service-title">Website Design</h6>
-                    <p class="service-description">Responsive Design, Mobile interface design, HTML & CSS</p>
-                  </div>
-                </div>
-                <!-- Single service-->
-                <div class="col-12 col-md-6 col-lg-4">
-                  <div class="single-service"><i class="icon service-icon ion-ios-color-palette"></i>
-                    <h6 class="service-title">Graphic Design</h6>
-                    <p class="service-description">Typography, Color Theory, Branding and Identity, Online-Offline media</p>
-                  </div>
-                </div>
-                <!-- Single service-->
-                <div class="col-12 col-md-6 col-lg-4">
-                  <div class="single-service"><i class="icon service-icon ion-md-bulb"></i>
-                    <h6 class="service-title">AI-Assisted Design</h6>
-                    <p class="service-description">Prompt Engineering, Claude &amp; ChatGPT, AI Prototyping, Figma + AI Workflows</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <!-- Resume lightbox-->
-  <div class="lightbox-wrapper" id="resume" data-simplebar>
-    <div class="container">
-      <div class="lightbox-close">
-        <div class="close-btn" data-modal-close=""><span class="btn-line"></span></div>
-      </div>
-      <div class="row">
-        <div class="col-12">
-          <div class="lightbox-content">
-            <div class="row">
-              <div class="col-12">
-                <div class="section-heading page-heading">
-                  <p class="section-description">My Resume</p>
-                  <h2 class="section-title">Resume</h2>
-                  <div class="animated-bar"></div>
-                </div>
-              </div>
-            </div>
-            <!-- Resume section-->
-            <div class="resume-section single-section">
-              <div class="row">
-                <!-- Education part-->
-                <div class="col-12 col-md-6">
-                  <div class="col-block education">
-                    <h3 class="col-title">Experience</h3>
-                    <div class="resume-item"><span class="item-arrow"></span>
-                      <h5 class="item-title">NexBean<br>(Outsourced to PTTEP)</h5><span class="item-details">UX/UI Designer (Aug 2025 - Present)</span>
-                      <p class="item-description">Working on-site with PTTEP's UX/UI team on enterprise design systems and internal digital products.
-                        <br>
-                        <br><b>Nualta Design System</b>
-                        <br>- Architecting PTTEP's Nualta Design System.
-                        <br>- Writing component documentation and usage standards for designers and developers.
-                        <br>- Building Figma-based tooling and workflows to keep design and code in sync.
-                        <br>
-                        <br><b>Vessel Route Optimization (Supply Chain Management Digital)</b>
-                        <br>- Redesigning the vessel scheduling screen to improve clarity and planning workflows.
-                        <br>
-                        <br><b>AG Grid Figma Library</b>
-                        <br>- Converting AG Grid theming tokens into a Figma design system for data-heavy screens.
-                        <br>
-                        <br><b>Illustration &amp; Icon Library</b>
-                        <br>- Consolidating PTTEP illustrations and icons into a single shared Figma library.
-                      </br>
-                      </br>Skills: Design System, Figma, Component Documentation, UI Flow
-                      </p>
-                    </div>
-                    <div class="resume-item"><span class="item-arrow"></span>
-                      <h5 class="item-title">Thai Micro Digital Solution<br>(a subsidiary of Thai Credit Bank)</h5><span class="item-details">UX/UI Designer (Feb 2023 - Jul 2025)</span>
-                      <p class="item-description">My role involves overseeing project design, converting conceptual ideas into tangible UX/UI designs, user journeys, process flows, and functional prototypes.
-                        <br>
-                        <br>project, I was responsible for:
-                        <br>
-                        <br><b>New 2025 “Micro Pay e-Wallet” Application project</b>
-                        <br>- Working with the Business Development (BD) team to collect all necessary requirements and then develop UX/UI mockups and prototypes for the new application.
-                        <br>- Establishing the design system researching and developing the user interface for every function.
-                        <br>- Creating the new 2025 UI interface in accordance with Business Development's specifications.
-                        <br>- The user journey flow for all features within the new application.
-                        <br>
-                        <br><b>Digital Wallet Project (by Government)</b>
-                        <br>- Work with the Business Development (BD) team to collect project requirements and establish system flows.
-                        <br>- Designed and developed the application's UI mockups and interactive prototypes.
-                        <br>- Crafted detailed user journey flows, integrating them with Government’s API specifications
-                        <br>- Collaborated closely with the BD team on UI interface design, delivering prototypes for user testing.
-                        <br>
-                        <br><b>New Micro Pay Website Project</b>
-                        <br>- Work with Business Development (BD) and Sales teams to brainstorm and gather ideas for new information Website.
-                        <br>- Provided the ideas and strategic solutions for the website and user experience.
-                        <br>- Developed user journeys for the website.
-                        <br>- Translated ideas into mockups and UI interfaces, culminating in functional prototypes.
-                        <br>- Supported frontend developers by providing information and resolving HTML + CSS
-                      </br>
-                      </br>Skills: UI Flow, Figma, Adobe Photoshop, Adobe Illustrator
-                      </p>
-                    </div>
-                    <div class="resume-item"><span class="item-arrow"></span>
-                      <h5 class="item-title">Ever Medical Technology</h5><span class="item-details">Senior UX/UI Designer (Nov 2021 - Jan 2023)</span>
-                      <p class="item-description">Manage Design Team for all projects
-                        <br>
-                        <br>Hospital System project
+<header class="top">
+<div class="wrap">
+<a class="brand" href="#top">Jetanat Sukhawadee</a>
+<nav class="nav" aria-label="Main">
+<a href="#work">Work</a>
+<a href="#experience">Experience</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
 
-                        <br>- Design Dashboard UX/UI interface, Mock up, Prototype
-                        <br>- User Journey flow
-                        <br>
-                        <br>Healthcare system project
-                        <br>- Design Dashboard UX/UI interface, Mock up, Prototype
-                        <br>
-                        <br>Graphic Design project
-                        <br>Design Logo, Graphic, Company stuff T-shirt Box Bag
-                      </br>
-                      </br>Skills: UI Flow, Figma, Adobe Photoshop, Adobe Illustrator
-                      </p>
-                    </div>
-                    <div class="resume-item"><span class="item-arrow"></span>
-                      <h5 class="item-title">Ascend Group</h5><span class="item-details">UX Designer Manager (July 2021 - Oct 2021)</span>
-                      <p class="item-description">Manage Design Team for all projects
-                        <br>
-                        <br>- Design Website, Web Mobile, UX and UI for TrueMoney
-                      </br>
-                      </br>Skills: Figma, Adobe Photoshop, Adobe Illustrator
-                      </p>
-                    </div>
-                  </div>
-                </div>
-                <!-- Experience part-->
-                <div class="col-12 col-md-6">
-                  <div class="col-block experience">
-                    <h3 class="col-title"></h3></br></h3>
-                    <div class="resume-item"><span class="item-arrow"></span>
-                      <h5 class="item-title">HarmonyX Solution</h5><span class="item-details">UI UX Designer (Freelance) (Feb 2021 - May 2021)</span>
-                      <p class="item-description">Design UX/UI for E-commerce Website and Mobile
-                        <br>
-                        <br>- Design E-commerces Website interface
-                      </br>
-                      </br>Skills: Figma, Adobe Photoshop, Adobe Illustrator
-                      </p>
-                    </div>
-                    <div class="resume-item"><span class="item-arrow"></span>
-                      <h5 class="item-title">Boots Thailand</h5><span class="item-details">Marketing Designer (Freelance) (Oct 2020 - Dec 2020)</span>
-                      <p class="item-description">Design online advertise, Banner, E-Magazine, Offline Printing for all type of marketing advertise
-                      </br>
-                      </br>Skills: Figma, Adobe XD, Adobe Photoshop, Adobe Illustrator
-                      </p>
-                    </div>
-                    <div class="resume-item"><span class="item-arrow"></span>
-                      <h5 class="item-title">Excel Bangkok</h5><span class="item-details">UX UI, Template Designer (Oct 2015 - Aug 2020)</span>
-                      <p class="item-description">UX/UI, Transfer from pdf design to be a code for Printing Machine can understand (In-House Program) for all type of printing Photo Sign Board, Brochure, WC, DL, Name Card, Booklet
-                      </br>
-                      </br>Skills: Figma, Adobe Photoshop, Adobe Illustrator
-                      </p>
-                    </div>
-                    <div class="resume-item"><span class="item-arrow"></span>
-                      <h5 class="item-title">Dancing Bonzai</h5><span class="item-details">Senior Web Designer, Web Coder (Mar 2012 - Sep 2015)</span>
-                      <p class="item-description">Managing for all company's design work and website coding, developing, creating E-Mailing Wordpress Design, install, Admin for front end and back end, editing html php css E-Commerce system (Magento, Prestashop) Design, install, Admin for front end and back end, editing html php css
-                      </br>
-                      </br>Skills: Adobe Photoshop, Adobe Illustrator, Adobe Dream weaver, HTML & CSS,Wordpress, Magento, Prestashop
-                      </p>
-                    </div>
-                    <div class="resume-item"><span class="item-arrow"></span>
-                      <h5 class="item-title">Deliverly Thai Rentracks Company</h5><span class="item-details">Senior Web Designer (Nov 2010 - Feb 2012)</span>
-                      <p class="item-description">Managing for all company's client and product website, developing, creating and design website Creating and design website for SEO developing
-                      </br>
-                      </br>Skills: Adobe Photoshop, Adobe Illustrator, Adobe Dream weaver, HTML & CSS,Wordpress
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- Skills section-->
-            <div class="skills-section single-section">
-              <div class="row">
-                <div class="col-12">
-                  <div class="section-heading">
-                    <p class="section-description">My level of knowledge in some tools</p>
-                    <h2 class="section-title">My Skills</h2>
-                  </div>
-                </div>
-              </div>
-              <div class="row">
-                <div class="col-12 col-md-6">
-                  <div class="single-skill">
-                    <div class="skill-info"><span class="skill-name">UX/UI Design</span></div>
-                  </div>
-                  <div class="single-skill">
-                    <div class="skill-info"><span class="skill-name">Design System</span></div>
-                  </div>
-                <div class="single-skill">
-                    <div class="skill-info"><span class="skill-name">System Flow</span></div>
-                </div>
-                <div class="single-skill">
-                    <div class="skill-info"><span class="skill-name">AI-Assisted Design</span></div>
-                </div>
-              </div>
+<main id="top">
 
-              <div class="col-12 col-md-6">
-                <div class="single-skill">
-                  <div class="skill-info"><span class="skill-name">Website Design</span></div>
-                </div>
-                <div class="single-skill">
-                  <div class="skill-info"><span class="skill-name">Graphic Design</span></div>
-                </div>
-                <div class="single-skill">
-                  <div class="skill-info"><span class="skill-name">HTML & CSS</span></span></div>
-                </div>
-                <div class="single-skill">
-                  <div class="skill-info"><span class="skill-name">Prompt Engineering</span></div>
-                </div>
-              </div>
+<div class="wrap hero">
+<p class="eyebrow">Senior UX/UI Designer · Design Systems</p>
+<h1>I build the systems enterprise UI runs on.</h1>
+<p class="lead">Token architecture, component governance and AI-ready handoff — so designers, developers and AI tools ship consistent interfaces without redrawing them. 15+ years in web and product design, most recently on an enterprise design system in the energy sector.</p>
+<div class="btns">
+<a class="btn btn-primary" href="#work">See case studies</a>
+<a class="btn btn-ghost" href="cv/Jetanat_Sukhawadee_2025.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+</div>
+</div>
 
-                </div>
-              </div>
-            </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <!-- Portfolio lightbox-->
-  <div class="lightbox-wrapper" id="portfolio" data-simplebar>
-    <div class="container">
-      <div class="lightbox-close">
-        <div class="close-btn" data-modal-close=""><span class="btn-line"></span></div>
-      </div>
-      <div class="row">
-        <div class="col-12">
-          <div class="lightbox-content">
-            <div class="row">
-              <div class="col-12">
-                <div class="section-heading page-heading">
-                  <p class="section-description">Showcasing some of my best work</p>
-                  <h2 class="section-title">Portfolio</h2>
-                  <div class="animated-bar"></div>
-                </div>
-              </div>
-            </div>
-            <!-- Portfolio section-->
-            <div class="portfolio-section single-section">
-              <div class="row">
-                <!-- Filter nav-->
-                <div class="col-12">
-                  <ul class="list-inline filter-control" role="group" aria-label="Filter Control">
-                    <li class="list-inline-item tab-active" data-filter="*">All</li>
-                    <li class="list-inline-item" data-filter=".uxui">UX/UI</li>
-                    <li class="list-inline-item" data-filter=".web">Website</li>
-                    <li class="list-inline-item" data-filter=".systemflow">System Flow</li>
-                    <li class="list-inline-item" data-filter=".graphic">Graphic</li>
-                  </ul>
-                </div>
-              </div>
-              <!-- Thumbnail list-->
-              <div class="portfolio-grid row">
-                <!-- Single item-->
-                <div class="single-item col-6 col-lg-4 web"><a class="portfolio-item" href="img/item-1.png" data-lightbox>
-                    <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="img/item-1.png">
-                      <div class="item-content">
-                        <h6 class="content-title">Medical Dashboard</h6><span class="content-more">More Info</span>
-                      </div>
-                    </div>
-                  </a></div>
-                <!-- Single item-->
-                <div class="single-item col-6 col-lg-4 web"><a class="portfolio-item" href="img/item-2.png" data-lightbox>
-                    <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="img/item-2.png">
-                      <div class="item-content">
-                        <h6 class="content-title">E-Commerce</h6><span class="content-more">More Info</span>
-                      </div>
-                    </div>
-                  </a></div>
-                <!-- Single item-->
-                <div class="single-item col-6 col-lg-4 systemflow"><a class="portfolio-item" href="img/item-3.png" data-lightbox>
-                    <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="img/item-3.png">
-                      <div class="item-content">
-                        <h6 class="content-title">UI Flow</h6><span class="content-more">More Info</span>
-                      </div>
-                    </div>
-                  </a></div>
-                <!-- Single item-->
-                <div class="single-item col-6 col-lg-4 graphic"><a class="portfolio-item" href="img/item-4.png" data-lightbox>
-                    <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="img/item-4.png">
-                      <div class="item-content">
-                        <h6 class="content-title">Graphic Design</h6><span class="content-more">More Info</span>
-                      </div>
-                    </div>
-                  </a></div>
-                <!-- Single item-->
-                <div class="single-item col-6 col-lg-4 uxui"><a class="portfolio-item" href="img/item-5.png" data-lightbox>
-                    <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="img/item-5.png">
-                      <div class="item-content">
-                        <h6 class="content-title">Design System</h6><span class="content-more">More Info</span>
-                      </div>
-                    </div>
-                  </a></div>
-                <!-- Single item-->
-                <div class="single-item col-6 col-lg-4 web"><a class="portfolio-item" href="img/item-6.png" data-lightbox>
-                    <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="img/item-6.png">
-                      <div class="item-content">
-                        <h6 class="content-title">Website</h6><span class="content-more">More Info</span>
-                      </div>
-                    </div>
-                  </a></div>
-                  <!-- Single item-->
-                <div class="single-item col-6 col-lg-4 uxui"><a class="portfolio-item" href="img/item-7.png" data-lightbox>
-                    <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="img/item-7.png">
-                      <div class="item-content">
-                        <h6 class="content-title">UX Research</h6><span class="content-more">More Info</span>
-                      </div>
-                    </div>
-                  </a></div>
-                  <!-- Single item-->
-                <div class="single-item col-6 col-lg-4 uxui"><a class="portfolio-item" href="img/item-8.png" data-lightbox>
-                    <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="img/item-8.png">
-                      <div class="item-content">
-                        <h6 class="content-title">UI Flow</h6><span class="content-more">More Info</span>
-                      </div>
-                    </div>
-                  </a></div>
-                  <!-- Single item-->
-                <div class="single-item col-6 col-lg-4 graphic"><a class="portfolio-item" href="img/item-9.png" data-lightbox>
-                    <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="img/item-9.png">
-                      <div class="item-content">
-                        <h6 class="content-title">Graphic Design</h6><span class="content-more">More Info</span>
-                      </div>
-                    </div>
-                  </a></div>
-                  <!-- Single item-->
-                <div class="single-item col-6 col-lg-4 systemflow"><a class="portfolio-item" href="img/item-10.png" data-lightbox>
-                    <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="img/item-10.png">
-                      <div class="item-content">
-                        <h6 class="content-title">Website Flow</h6><span class="content-more">More Info</span>
-                      </div>
-                    </div>
-                  </a></div>
-                  <!-- Single item-->
-                <div class="single-item col-6 col-lg-4 web"><a class="portfolio-item" href="img/item-11.png" data-lightbox>
-                    <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="img/item-11.png">
-                      <div class="item-content">
-                        <h6 class="content-title">Website Design</h6><span class="content-more">More Info</span>
-                      </div>
-                    </div>
-                  </a></div>
-                  <!-- Single item-->
-                <div class="single-item col-6 col-lg-4 uxui"><a class="portfolio-item" href="img/item-12.png" data-lightbox>
-                    <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="img/item-12.png">
-                      <div class="item-content">
-                        <h6 class="content-title">Design System</h6><span class="content-more">More Info</span>
-                      </div>
-                    </div>
-                  </a></div>
-                  <!-- Single item-->
-                <div class="single-item col-6 col-lg-4 uxui"><a class="portfolio-item" href="img/item-13.png" data-lightbox>
-                    <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="img/item-13.png">
-                      <div class="item-content">
-                        <h6 class="content-title">UI Flow</h6><span class="content-more">More Info</span>
-                      </div>
-                    </div>
-                  </a></div>
-                  <!-- Single item-->
-                <div class="single-item col-6 col-lg-4 web"><a class="portfolio-item" href="img/item-14.png" data-lightbox>
-                    <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="img/item-14.png">
-                      <div class="item-content">
-                        <h6 class="content-title">Website Design</h6><span class="content-more">More Info</span>
-                      </div>
-                    </div>
-                  </a></div>
-                  <!-- Single item-->
-                <div class="single-item col-6 col-lg-4 systemflow"><a class="portfolio-item" href="img/item-15.png" data-lightbox>
-                    <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="img/item-15.png">
-                      <div class="item-content">
-                        <h6 class="content-title">UI Flow</h6><span class="content-more">More Info</span>
-                      </div>
-                    </div>
-                  </a></div>
-                  <!-- Single item-->
-                <div class="single-item col-6 col-lg-4 systemflow"><a class="portfolio-item" href="img/item-16.png" data-lightbox>
-                    <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="img/item-16.png">
-                      <div class="item-content">
-                        <h6 class="content-title">UI Flow</h6><span class="content-more">More Info</span>
-                      </div>
-                    </div>
-                  </a></div>
-                  <!-- Single item-->
-                <div class="single-item col-6 col-lg-4 systemflow"><a class="portfolio-item" href="img/item-17.png" data-lightbox>
-                    <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="img/item-17.png">
-                      <div class="item-content">
-                        <h6 class="content-title">System Flow</h6><span class="content-more">More Info</span>
-                      </div>
-                    </div>
-                  </a></div>
-                  <!-- Single item-->
-                <div class="single-item col-6 col-lg-4 uxui"><a class="portfolio-item" href="img/item-18.png" data-lightbox>
-                    <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="img/item-18.png">
-                      <div class="item-content">
-                        <h6 class="content-title">UI Flow</h6><span class="content-more">More Info</span>
-                      </div>
-                    </div>
-                  </a></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <!-- Contact lightbox-->
-  <div class="lightbox-wrapper" id="contact" data-simplebar>
-    <div class="container">
-      <div class="lightbox-close">
-        <div class="close-btn" data-modal-close=""><span class="btn-line"></span></div>
-      </div>
-      <div class="row">
-        <div class="col-12">
-          <div class="lightbox-content">
-            <div class="row">
-              <div class="col-12">
-                <div class="section-heading page-heading">
-                  <p class="section-description">Feel free to contact me anytimes</p>
-                  <h2 class="section-title">Get in Touch</h2>
-                  <div class="animated-bar"></div>
-                </div>
-              </div>
-            </div>
-            <!-- Contact section-->
-            <div class="contact-section single-section">
-              <div class="row">
-                <!-- Contact form-->
-                <div class="col-12 col-lg-7">
-                  <form class="contact-form" id="contact-form" action="php/contact.php">
-                    <h4 class="content-title">Message Me</h4>
-                    <div class="row">
-                      <div class="col-12 col-md-6 form-group"><input class="form-control" id="contact-name" type="text" name="name" placeholder="Name" required=""></div>
-                      <div class="col-12 col-md-6 form-group"><input class="form-control" id="contact-email" type="email" name="email" placeholder="Email" required=""></div>
-                      <div class="col-12 form-group"><input class="form-control" id="contact-subject" type="text" name="subject" placeholder="Subject" required=""></div>
-                      <div class="col-12 form-group form-message"><textarea class="form-control" id="contact-message" name="message" placeholder="Message" rows="5" required=""></textarea></div>
-                      <div class="col-12 form-submit"><button class="btn button-main button-scheme" id="contact-submit" type="submit">Send Message</button>
-                        <p class="contact-feedback"></p>
-                      </div>
-                    </div>
-                  </form>
-                </div>
-                <!-- Contact info-->
-                <div class="col-12 col-lg-5">
-                  <div class="contact-info">
-                    <h4 class="content-title">Contact Info</h4>
-                    <p class="info-description">Always available, Feel free to contact me!</p>
-                    <ul class="list-unstyled list-info">
-                      <li>
-                        <div class="media align-items-center"><span class="info-icon"><i class="icon ion-logo-ionic"></i></span>
-                          <div class="media-body info-details">
-                            <h6 class="info-type">Name</h6><span class="info-value">Jetanat Sukhawadee</span>
-                          </div>
-                        </div>
-                      </li>
-                      <li>
-                        <div class="media align-items-center"><span class="info-icon"><i class="icon ion-md-map"></i></span>
-                          <div class="media-body info-details">
-                            <h6 class="info-type">Location</h6><span class="info-value">Bang Phli, Samut Prakan</span>
-                          </div>
-                        </div>
-                      </li>
-                      <li>
-                        <div class="media align-items-center"><span class="info-icon"><i class="icon ion-md-call"></i></span>
-                          <div class="media-body info-details">
-                            <h6 class="info-type">Call Me</h6><span class="info-value"><a href="tel:+66898999673">+66 8 9899 9673</a></span>
-                          </div>
-                        </div>
-                      </li>
-                      <li>
-                        <div class="media align-items-center"><span class="info-icon"><i class="icon ion-md-send"></i></span>
-                          <div class="media-body info-details">
-                            <h6 class="info-type">Email Me</h6><span class="info-value"><a href="mailto:jetanat.g@gmail.com">jetanat.g@gmail.com</a></span>
-                          </div>
-                        </div>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <!-- removeIf(customizerDist)-->
-  <div class="demo-tool">
-    <div class="tool-wrapper">
-      <span class="tool-toggler"><i class="icon ion-md-settings"></i></span>
-      <div class="tool-box">
-        <ul class="list-inline single-block color-switcher">
-          <li class="list-inline-item" style="background-color: #2c31ff;" data-path="css/colors/main-blueviolet.css"></li>
-          <li class="list-inline-item" style="background-color: #3460D1;" data-path="css/colors/main-nightskyblue.css"></li>
-          <li class="list-inline-item" style="background-color: #EE3158;" data-path="css/colors/main-redpink.css"></li>
-          <li class="list-inline-item" style="background-color: #007bff;" data-path="css/colors/main-blue.css"></li>
-          <li class="list-inline-item" style="background-color: #17a2b8;" data-path="css/colors/main-cyan.css"></li>
-          <li class="list-inline-item" style="background-color: #3365b0;" data-path="css/colors/main-darkblue.css"></li>
-          <li class="list-inline-item" style="background-color: #a435b7;" data-path="css/colors/main-darkmagenta.css"></li>
-          <li class="list-inline-item" style="background-color: #c93e70;" data-path="css/colors/main-darkpink.css"></li>
-          <li class="list-inline-item" style="background-color: #bf2a3d;" data-path="css/colors/main-darkred.css"></li>
-          <li class="list-inline-item" style="background-color: #28a745;" data-path="css/colors/main-green.css"></li>
-          <li class="list-inline-item" style="background-color: #6610f2;" data-path="css/colors/main-indigo.css"></li>
-          <li class="list-inline-item" style="background-color: #fd7e14;" data-path="css/colors/main-orange.css"></li>
-          <li class="list-inline-item" style="background-color: #e83e8c;" data-path="css/colors/main-pink.css"></li>
-          <li class="list-inline-item" style="background-color: #6f42c1;" data-path="css/colors/main-purple.css"></li>
-          <li class="list-inline-item" style="background-color: #dc3545;" data-path="css/colors/main-red.css"></li>
-          <li class="list-inline-item" style="background-color: #20c997;" data-path="css/colors/main-teal.css"></li>
-          <li class="list-inline-item" style="background-color: #333;" data-path="css/colors/main-dark.css"></li>
-          <li class="list-inline-item" style="background-color: #78b230;" data-path="css/colors/main-yellowgreen.css"></li>
-          <li class="list-inline-item" style="background-color: #E16F7C;" data-path="css/colors/main-tangopink.css"></li>
-          <li class="list-inline-item" style="background-color: #6F73D2;" data-path="css/colors/main-moodyblue.css"></li>
-          <li class="list-inline-item" style="background-color: #664C43;" data-path="css/colors/main-brown.css"></li>
-          <li class="list-inline-item" style="background-color: #4770D9;" data-path="css/colors/main-royalblue.css"></li>
-          <li class="list-inline-item" style="background-color: #ffb100;" data-path="css/colors/main-darkyellow.css"></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-  <!-- endremoveIf(customizerDist)-->
-  <!-- Scripts-->
-  <script src="js/jquery.min.js"></script>
-  <script src="js/bootstrap.bundle.min.js"></script>
-  <script src="js/imagesloaded.pkgd.min.js"></script>
-  <script src="js/isotope.pkgd.min.js"></script>
-  <script src="js/animatedModal.js"></script>
-  <script src="js/tiny-slider.js"></script>
-  <script src="js/lity.min.js"></script>
-  <script src="js/simplebar.min.js"></script>
-  <script src="js/jquery.mb.YTPlayer.min.js"></script>
-  <script src="js/main.js"></script>
-  <!-- Custom JS (Add your custom JS scripts to this file)-->
-  <script src="js/custom.js"></script>
-  <!-- removeIf(customizerDist)-->
-  <!-- <script src="../customizer/main.js"></script> -->
-  <!-- endremoveIf(customizerDist)-->
+<section id="about">
+<div class="wrap">
+<div class="sec-head"><h2>Systems first. Screens follow.</h2></div>
+<div class="grid g3">
+<div class="pillar"><div class="num">01</div><h3>Token architecture</h3><p>Primitive → semantic → component tokens in Figma Variables, with light/dark modes and theme switching that maps 1:1 to code.</p></div>
+<div class="pillar"><div class="num">02</div><h3>Component governance</h3><p>Naming rules, state matrices and contribution rules that keep a library consistent as products and teams grow.</p></div>
+<div class="pillar"><div class="num">03</div><h3>AI-ready handoff</h3><p>Structured docs and prompt pipelines that let developers and AI tools build from the system instead of guessing from screens.</p></div>
+</div>
+</div>
+</section>
+
+<section id="work">
+<div class="wrap">
+<div class="sec-head"><h2>Selected case studies</h2><span class="tag">Company names withheld</span></div>
+<div class="grid g2">
+
+<div class="card">
+<div class="card-art"><span class="chip">color/blue/600</span><span class="arrow" aria-hidden="true">→</span><span class="chip">action/primary</span><span class="arrow" aria-hidden="true">→</span><span class="chip on">button/bg</span></div>
+<div class="card-body"><span class="tag">01 · Design system</span><h3>Enterprise token architecture &amp; theme bridge</h3><p>A layered token system that lets one set of screens run on two design systems through variable modes.</p><span class="more soon">Case study coming soon</span></div>
+</div>
+
+<div class="card">
+<div class="card-art"><span class="chip">Figma</span><span class="arrow" aria-hidden="true">→</span><span class="chip">AI agent</span><span class="arrow" aria-hidden="true">→</span><span class="chip on">Docs page</span></div>
+<div class="card-body"><span class="tag">02 · AI workflow</span><h3>AI-agent pipeline for component docs</h3><p>Standardized anatomy, states and usage pages generated from the live Figma library, with human review before release.</p><span class="more soon">Case study coming soon</span></div>
+</div>
+
+<div class="card">
+<div class="card-art"><span class="chip">4 px grid</span><span class="chip">S · M · L · XL</span><span class="chip on">color tokens only</span></div>
+<div class="card-body"><span class="tag">03 · Visual system</span><h3>Token-bound illustration system</h3><p>Unifying every product's illustrations under the same grid, sizes and color tokens as the UI — dark mode included.</p><span class="more soon">Case study coming soon</span></div>
+</div>
+
+<a class="card" href="case-vessel-scheduling.html">
+<div class="card-art"><span class="chip">Request</span><span class="arrow" aria-hidden="true">→</span><span class="chip on">Vessel</span><span class="arrow" aria-hidden="true">→</span><span class="chip">Config</span></div>
+<div class="card-body"><span class="tag">04 · Product UX</span><h3>Scheduling offshore vessels without scrolling</h3><p>Redesigning a dense map, Gantt and table screen so planners see, compare and assign vessels in one view.</p><span class="more">Read case study →</span></div>
+</a>
+
+</div>
+</div>
+</section>
+
+<section id="experience">
+<div class="wrap">
+<div class="sec-head"><h2>Experience</h2></div>
+
+<div class="job"><div class="job-when">Aug 2025 – Dec 2026</div><div class="job-what"><h3>Senior UX/UI Designer</h3><div class="co">NexBean, outsourced to PTTEP</div><ul><li>Built and maintained an enterprise design system on Ant Design v5: token architecture, variants, light/dark modes</li><li>Designed an AI-agent prompt system that generates component documentation from live Figma components</li><li>Mapped Figma components to code with Code Connect; converted AG Grid theming tokens into Figma</li><li>Redesigned the vessel route scheduling screen and led the illustration system end to end</li></ul></div></div>
+
+<div class="job"><div class="job-when">Feb 2023 – Jul 2025</div><div class="job-what"><h3>UX/UI Designer</h3><div class="co">Thai Micro Digital Solution (Thai Credit Bank)</div><ul><li>Led UX/UI for the Micro Pay e-Wallet app and a government Digital Wallet project: journeys, prototypes and API-aligned flows</li><li>Set up the app's design system and designed the Micro Pay website</li><li>Worked with BD and Sales on requirements; supported frontend developers through handoff</li></ul></div></div>
+
+<div class="job"><div class="job-when">Nov 2021 – Jan 2023</div><div class="job-what"><h3>Senior UX/UI Designer</h3><div class="co">Ever Medical Technology</div><ul><li>Managed the design team; designed dashboards and journeys for hospital and healthcare systems</li></ul></div></div>
+
+<div class="job"><div class="job-when">Jul 2021 – Oct 2021</div><div class="job-what"><h3>UX Designer Manager</h3><div class="co">Ascend Group (TrueMoney)</div><ul><li>Managed the design team; designed web, mobile web, UX and UI for TrueMoney</li></ul></div></div>
+
+<div class="job"><div class="job-when">2012 – 2021</div><div class="job-what"><h3>Web, UI and template design</h3><div class="co">Excel Bangkok · Dancing Bonzai · freelance (HarmonyX, Boots Thailand)</div><ul><li>E-commerce sites (Magento, PrestaShop, WordPress), print-ready templates and marketing design</li></ul></div></div>
+
+<div style="margin-top:40px">
+<h3 style="font-size:19px">Tools &amp; skills</h3>
+<div class="skills">
+<span class="skill">Figma Variables</span><span class="skill">Code Connect</span><span class="skill">Ant Design v5</span><span class="skill">AG Grid</span><span class="skill">Design tokens</span><span class="skill">Component documentation</span><span class="skill">User journeys &amp; system flows</span><span class="skill">Prototyping</span><span class="skill">AI-assisted workflows</span><span class="skill">HTML &amp; CSS</span><span class="skill">Photoshop</span><span class="skill">Illustrator</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="wrap">
+<h2>Need a design system that scales?</h2>
+<p>Open to full-time, contract and remote roles in design systems and enterprise UX.</p>
+<div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:28px">
+<a class="link" href="mailto:jetanat.g@gmail.com">jetanat.g@gmail.com</a>
+<a class="link" href="tel:+66898999673">+66 89 899 9673</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer><div class="wrap">© 2026 Jetanat Sukhawadee · Bang Phli, Samut Prakan, Thailand</div></footer>
+
 </body>
-
 </html>
