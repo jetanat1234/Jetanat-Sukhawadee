@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token-Bound Illustration System — Jetanat Sukhawadee, Senior UX/UI Designer</title>
+<meta name="description" content="Case study: an illustration system governed by the same grid, sizes and color tokens as the UI, with light and dark mode support.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#FFFFFF}
+a{color:#2457D6}a:hover{color:#1A3FA0}
+code{font-family:ui-monospace,Menlo,monospace;font-size:.9em;background:#F4F6F9;border:1px solid #E3E6EC;border-radius:5px;padding:1px 6px}
+</style>
+<style>
+@media (max-width:600px){h1{font-size:36px!important}main{padding:40px 20px 64px!important}}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #14181F; background: #FFFFFF; min-height: 100vh">
+
+<header style="border-bottom: 1px solid #E3E6EC">
+<div style="max-width: 1080px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+<a href="index.html" style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px; color: #14181F; text-decoration: none">Jetanat Sukhawadee</a>
+<nav style="display: flex; gap: 24px; font-size: 14px">
+<a href="index.html#work" style="color: #4A5262; text-decoration: none">Work</a>
+<a href="index.html#about" style="color: #4A5262; text-decoration: none">About</a>
+<a href="index.html#contact" style="color: #4A5262; text-decoration: none">Contact</a>
+</nav>
+</div>
+</header>
+
+<main style="max-width: 1080px; margin: 0 auto; padding: 64px 32px 96px">
+
+<p style="margin: 0 0 16px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #2457D6">Case study 03 · Visual system</p>
+<h1 style="margin: 0; max-width: 820px; font-family: 'Space Grotesk', sans-serif; font-size: 52px; line-height: 1.08; font-weight: 600">One visual language, many products: a token-bound illustration system</h1>
+<p style="margin: 20px 0 0; max-width: 680px; font-size: 19px; line-height: 1.55; color: #4A5262">Bringing every product’s icons and illustrations under the same rules as the UI — grid, sizes and colour tokens — so artwork follows light and dark mode like any component.</p>
+<div style="margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1px; background: #E3E6EC; border: 1px solid #E3E6EC; border-radius: 12px; overflow: hidden"><div style="background: #FFFFFF; padding: 20px"><div style="font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: #5E6676">Role</div><div style="margin-top: 6px; font-size: 15px">Senior UX/UI Designer (illustration lead)</div></div><div style="background: #FFFFFF; padding: 20px"><div style="font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: #5E6676">Context</div><div style="margin-top: 6px; font-size: 15px">Enterprise design system, multi-product energy-sector platform</div></div><div style="background: #FFFFFF; padding: 20px"><div style="font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: #5E6676">Tools</div><div style="margin-top: 6px; font-size: 15px">Figma, Figma Variables, AI image generation</div></div><div style="background: #FFFFFF; padding: 20px"><div style="font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: #5E6676">Timeline</div><div style="margin-top: 6px; font-size: 15px"><span style="color: #B4530A">[X months]</span></div></div></div>
+
+<section style="margin-top: 88px; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 180px; max-width: 220px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 600; color: #2457D6">01</div><h2 style="margin: 6px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600">The problem</h2></div>
+<div style="flex: 999 1 560px; min-width: 0">
+<p style="margin: 0px 0 0; font-size: 17px; line-height: 1.65; color: #2B313C">Each product shipped its own illustrations.</p><div style="margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px"><div style="padding: 18px; border: 1px solid #E3E6EC; border-radius: 10px"><div style="font-weight: 600; font-size: 15px">Mixed styles</div><div style="margin-top: 6px; font-size: 14px; line-height: 1.5; color: #4A5262">Empty states and guides looked unrelated from one app to the next.</div></div><div style="padding: 18px; border: 1px solid #E3E6EC; border-radius: 10px"><div style="font-weight: 600; font-size: 15px">Raw colours</div><div style="margin-top: 6px; font-size: 14px; line-height: 1.5; color: #4A5262">Hex values everywhere — nothing survived a switch to dark mode.</div></div><div style="padding: 18px; border: 1px solid #E3E6EC; border-radius: 10px"><div style="font-weight: 600; font-size: 15px">No size rules</div><div style="margin-top: 6px; font-size: 14px; line-height: 1.5; color: #4A5262">Every asset was drawn at whatever size the screen needed.</div></div></div>
+</div>
+</section>
+<section style="margin-top: 72px; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 180px; max-width: 220px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 600; color: #2457D6">02</div><h2 style="margin: 6px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600">The goal</h2></div>
+<div style="flex: 999 1 560px; min-width: 0">
+<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; line-height: 1.35; font-weight: 500">Treat illustration as part of the design system — tokens, grid and sizes — not one-off artwork.</p>
+</div>
+</section>
+<section style="margin-top: 72px; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 180px; max-width: 220px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 600; color: #2457D6">03</div><h2 style="margin: 6px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600">Visual architecture</h2></div>
+<div style="flex: 999 1 560px; min-width: 0">
+<p style="margin: 0px 0 0; font-size: 17px; line-height: 1.65; color: #2B313C">Geometry, not taste. Proportions come from golden-ratio circles derived from the brand mark; everything sits on a 4 px grid at actual size.</p><div style="margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px">
+<div style="padding: 20px; background: #F4F6F9; border-radius: 12px; text-align: center">
+<svg viewBox="0 0 160 160" width="100%" style="max-width: 220px" aria-label="4 px grid with golden-ratio circles">
+<defs><pattern id="g" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M8 0H0V8" fill="none" stroke="#D5DAE3" stroke-width=".6"/></pattern></defs>
+<rect width="160" height="160" fill="url(#g)"/>
+<circle cx="80" cy="80" r="64" fill="none" stroke="#2457D6" stroke-width="1.2"/>
+<circle cx="80" cy="80" r="39.6" fill="none" stroke="#2457D6" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="80" cy="80" r="24.5" fill="none" stroke="#2457D6" stroke-width="1.2"/>
+<rect x="44" y="64" width="72" height="56" rx="12" fill="#D6E0FA" stroke="#2457D6" stroke-width="1.5"/>
+<rect x="46" y="66" width="72" height="56" rx="12" fill="none" stroke="#1A3FA0" stroke-width="1" opacity=".35"/>
+</svg>
+<div style="margin-top: 8px; font-size: 13px; color: #4A5262">4 px grid · golden-ratio circles · fixed depth offset</div></div>
+<div style="padding: 20px; background: #F4F6F9; border-radius: 12px; display: flex; align-items: flex-end; justify-content: center; gap: 14px">
+<div style="text-align: center"><div style="width: 32px; height: 32px; border-radius: 5px; background: #D6E0FA; border: 1.5px solid #2457D6; "></div><div style="margin-top: 6px; font-size: 12px; font-weight: 600; color: #4A5262">S</div></div><div style="text-align: center"><div style="width: 56px; height: 56px; border-radius: 9px; background: #D6E0FA; border: 1.5px solid #2457D6; box-shadow: 0 0 0 3px #2457D633;"></div><div style="margin-top: 6px; font-size: 12px; font-weight: 600; color: #2457D6">M</div></div><div style="text-align: center"><div style="width: 80px; height: 80px; border-radius: 13px; background: #D6E0FA; border: 1.5px solid #2457D6; "></div><div style="margin-top: 6px; font-size: 12px; font-weight: 600; color: #4A5262">L</div></div><div style="text-align: center"><div style="width: 104px; height: 104px; border-radius: 17px; background: #D6E0FA; border: 1.5px solid #2457D6; "></div><div style="margin-top: 6px; font-size: 12px; font-weight: 600; color: #4A5262">XL</div></div></div></div><ul style="margin: 20px 0 0; padding-left: 18px; font-size: 16px; line-height: 1.8; color: #2B313C"><li>Corner radius taken from one Ø24 circle at size M, scaling with size</li><li>Sizes S / M / L / XL — M is the reference every review starts from</li><li>Depth offset fixed at x2 y2 (at M), less rounding for a serious tone</li></ul>
+</div>
+</section>
+<section style="margin-top: 72px; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 180px; max-width: 220px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 600; color: #2457D6">04</div><h2 style="margin: 6px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600">Token binding</h2></div>
+<div style="flex: 999 1 560px; min-width: 0">
+<p style="margin: 0px 0 0; font-size: 17px; line-height: 1.65; color: #2B313C">Every fill and stroke is a design-system colour token. No raw hex — so illustrations switch with light and dark mode automatically.</p><div style="margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px"><div style="border: 1px solid #E3E6EC; border-radius: 10px; overflow: hidden"><div style="padding: 10px 14px; font-size: 12px; font-weight: 600; color: #5E6676; background: #F4F6F9">Light mode</div><div style="padding: 24px; background: #FFFFFF; display: flex; justify-content: center">
+<svg viewBox="0 0 120 90" width="150" aria-hidden="true"><rect x="20" y="22" width="80" height="56" rx="10" fill="#EEF3FD" stroke="#2457D6" stroke-width="2"/><rect x="32" y="36" width="40" height="6" rx="3" fill="#2457D6"/><rect x="32" y="50" width="56" height="6" rx="3" fill="#D6E0FA"/><circle cx="92" cy="22" r="12" fill="#2457D6"/></svg></div></div><div style="border: 1px solid #E3E6EC; border-radius: 10px; overflow: hidden"><div style="padding: 10px 14px; font-size: 12px; font-weight: 600; color: #5E6676; background: #F4F6F9">Dark mode</div><div style="padding: 24px; background: #0F1420; display: flex; justify-content: center">
+<svg viewBox="0 0 120 90" width="150" aria-hidden="true"><rect x="20" y="22" width="80" height="56" rx="10" fill="#1B2540" stroke="#8FB0F5" stroke-width="2"/><rect x="32" y="36" width="40" height="6" rx="3" fill="#8FB0F5"/><rect x="32" y="50" width="56" height="6" rx="3" fill="#2B3A63"/><circle cx="92" cy="22" r="12" fill="#5B8DEF"/></svg></div></div></div><p style="margin: 14px 0 0; font-size: 14px; color: #5E6676">Illustrative example. Real assets use the system’s own colour tokens.</p>
+</div>
+</section>
+<section style="margin-top: 72px; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 180px; max-width: 220px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 600; color: #2457D6">05</div><h2 style="margin: 6px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600">Taxonomy & library</h2></div>
+<div style="flex: 999 1 560px; min-width: 0">
+<p style="margin: 0px 0 0; font-size: 17px; line-height: 1.65; color: #2B313C">Two groups with clear jobs, plus a shared object library so new scenes are assembled, not drawn from scratch.</p><div style="margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px">
+<div style="padding: 20px; border: 1px solid #2457D6; border-radius: 10px; background: #EEF3FD"><div style="font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: #2457D6">System · S1–S7</div><div style="margin-top: 8px; font-size: 15px; line-height: 1.6">Page states, empty, error, success and guides for web and app.</div></div>
+<div style="padding: 20px; border: 1px solid #E3E6EC; border-radius: 10px"><div style="font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: #5E6676">Content · C1–C10</div><div style="margin-top: 8px; font-size: 15px; line-height: 1.6">Industry scenes for the energy sector, built from shared objects.</div></div>
+<div style="padding: 20px; border: 1px solid #E3E6EC; border-radius: 10px"><div style="font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: #5E6676">Object library</div><div style="margin-top: 8px; font-size: 15px; line-height: 1.6"><span style="color: #B4530A">[144]</span> generic objects in <span style="color: #B4530A">[12]</span> categories, reused to build new scenes.</div></div></div>
+</div>
+</section>
+<section style="margin-top: 72px; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 180px; max-width: 220px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 600; color: #2457D6">06</div><h2 style="margin: 6px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600">Governance</h2></div>
+<div style="flex: 999 1 560px; min-width: 0">
+<ul style="margin: 20px 0 0; padding-left: 18px; font-size: 16px; line-height: 1.8; color: #2B313C"><li>Written guideline: grid, sizes, colour, do / don’t</li><li>Style concepts pitched to stakeholders; direction chosen by users, not by taste</li><li>AI drafts from the guideline; a designer reviews every asset before release</li><li>All final files are editable vectors</li></ul>
+</div>
+</section>
+<section style="margin-top: 72px; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 180px; max-width: 220px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 600; color: #2457D6">07</div><h2 style="margin: 6px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600">Outcome</h2></div>
+<div style="flex: 999 1 560px; min-width: 0">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px"><div style="padding: 24px; border: 1px solid #E3E6EC; border-radius: 12px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 600; color: #B4530A">[56]</div><div style="margin-top: 6px; font-size: 14px; line-height: 1.5; color: #4A5262">illustrations rebuilt in one style</div></div><div style="padding: 24px; border: 1px solid #E3E6EC; border-radius: 12px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 600; color: #B4530A">[0 → N%]</div><div style="margin-top: 6px; font-size: 14px; line-height: 1.5; color: #4A5262">illustrations supporting dark mode</div></div><div style="padding: 24px; border: 1px solid #E3E6EC; border-radius: 12px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 600; color: #B4530A">[X days → Y hrs]</div><div style="margin-top: 6px; font-size: 14px; line-height: 1.5; color: #4A5262">to produce a new illustration</div></div></div><div style="margin-top: 16px; padding: 18px 20px; background: #F4F6F9; border-radius: 10px; font-size: 15px; line-height: 1.6"><span style="font-weight: 600">What I'd do next: </span><span style="color: #B4530A">[one line]</span></div>
+</div>
+</section>
+
+<nav style="margin-top: 96px; padding-top: 24px; border-top: 1px solid #E3E6EC; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 15px">
+<a href="case-ai-component-docs.html" style="text-decoration: none">← 02 AI pipeline for component docs</a>
+<a href="case-vessel-scheduling.html" style="text-decoration: none">04 Scheduling offshore vessels →</a>
+</nav>
+
+</main>
+</div>
+</body>
+</html>
